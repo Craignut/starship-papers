@@ -2,13 +2,14 @@
 
 **Prepared for:** Craig Hoenderop  
 **Date:** 1 December 2026 (Australia/Melbourne)  
-**Revision:** Rev 1.0  
+**Revision:** Rev 1.1  
 **Revisit Checkpoints:** June 2027 (6-month) · December 2027 (12-month)
 
 ---
 
 ## Revision History
 - **Rev 1.0 (1 Dec 2026):** Initial clinical baseline comparing US/global human-driven road fatalities against US commercial driverless (ADS) fatal-involvement reports over both the 16-month NHTSA SGO window and the trailing 12-month window, with explicit uncertainty bounds, risk-management framing, and delay-cost ledger.
+- **Rev 1.1 (1 Dec 2026):** Added Section 8, stating the 12-month per-trip ratio, WHO baseline, at-fault distinction, theoretical fleet-scale ceiling, and standing-still cost in plain terms.
 
 ---
 
@@ -63,3 +64,12 @@ Re-pull and compare the following figures against this Rev 1.0 baseline:
 2. Cumulative US and global driverless trip volumes (Waymo, Tesla Robotaxi, Zoox, Apollo Go, Pony.ai, WeRide).
 3. Narrowed 95% Poisson confidence intervals on the per-trip and per-mile safety multiples.
 4. Latest NHTSA US and WHO global human road-fatality baselines.
+
+---
+
+## 8. What These Numbers Mean (In Plain Terms)
+- **Four out of five:** In the trailing 12-month US window, a 78–80% lower fatal-involvement rate means that for every five fatal crashes recorded per trip under human control, roughly four did not occur under autonomous control (**DERIVED** from **PUBLISHED** NHTSA SGO and human baselines).
+- **Scale of the baseline:** Worldwide, human-driven road traffic kills **1.16 million** people a year — about **3,180 every day** (**PUBLISHED**, WHO). That is the working baseline any new transport system is measured against.
+- **Not causing the crash:** Zero at-fault fatal reports is the mechanical difference between a machine being struck by an external vehicle (such as a rear-ending motorcycle or a pedestrian thrown by another car) and a system initiating a fatal error itself.
+- **Theoretical fleet-scale ceiling (ASSUMED — not a prediction):** In theory, if the entire US vehicle fleet operated autonomously and held the exact 78–80% reduction observed in the trailing 12-month window, annual US road fatalities (~36,215/year) would fall by that same order — roughly four-fifths of fatal crashes avoided (**~28,000–29,000 fewer deaths/year**, **DERIVED**). Keep the boundary sharp: the **evidence** is a 12-month per-trip ratio from geofenced urban robotaxis with a thin sample (`n = 1`, 95% Poisson CI ~0.8× to 180×); the **assumption** is that the same ratio survives expansion to rural highways, interstates, all weather, and a full national fleet.
+- **Cost of standing still:** Because the existing fleet runs at a steady baseline of ~3,000 US deaths/month (~97,000/month globally, **DERIVED**), every month deployment stays on the current human baseline carries a predictable number of deaths that a proven lower-rate system would otherwise prevent.
